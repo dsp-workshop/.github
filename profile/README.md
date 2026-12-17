@@ -14,7 +14,7 @@
 | --- | --- | --- | --- |
 | [`dsp-workshop/blueprint`](https://github.com/dsp-workshop/blueprint) | `@dspws/blueprint` | MIT | Zero-dependency native DSP blueprint text/binary codec, GZip, `MD5F`, and zero-decompression header rewriter.<br>零依赖戴森球原生蓝图编解码、GZip、`MD5F` 与无解压头部重写库。 |
 | [`dsp-workshop/catalog`](https://github.com/dsp-workshop/catalog) | `@dspws/catalog` | MIT | Zero-dependency frozen static game catalog (items, prefabs, recipes, signal icons, tones, palettes, build menu).<br>零依赖游戏静态数据目录（物品、预制体、配方、信号图标、音色、调色板与建造栏）。 |
-| [`dsp-workshop/core`](https://github.com/dsp-workshop/core) | `@dspws/core` | MIT | Dense SoA factory topology engine, 25 native placement/collision/latitude diagnostics, binary snapshots, and lossless blueprint projection.<br>工厂拓扑引擎、25 项原版碰撞/规则/纬度诊断、二进制快照与无损蓝图投影。 |
+| [`dsp-workshop/core`](https://github.com/dsp-workshop/core) | `@dspws/core` | MIT | Dense SoA factory topology engine, 26 native placement/collision/latitude diagnostics, binary snapshots, and lossless blueprint projection.<br>工厂拓扑引擎、26 项原版碰撞/规则/纬度诊断、二进制快照与无损蓝图投影。 |
 | [`dsp-workshop/website`](https://github.com/dsp-workshop/website) | — | Docs & Issues | User guides, interaction design docs, and public issue tracker for [dspws.net](https://dspws.net).<br>在线设计器的功能说明、交互设计文档与公开问题反馈入口。 |
 
 ---
@@ -37,6 +37,7 @@ flowchart LR
 
 - Web designer bugs & feature requests: [Open an issue in `dsp-workshop/website`](https://github.com/dsp-workshop/website/issues)
 - Library bugs or API proposals: open an issue directly in [`blueprint`](https://github.com/dsp-workshop/blueprint/issues), [`catalog`](https://github.com/dsp-workshop/catalog/issues), or [`core`](https://github.com/dsp-workshop/core/issues).
+- Direct contact / 商务与版权联系: [contact@dspws.net](mailto:contact@dspws.net)
 
 ---
 
