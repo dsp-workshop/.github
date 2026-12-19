@@ -28,8 +28,8 @@ flowchart LR
   CORE --> WEB["DSP Workshop Web Designer<br/>https://dspws.net"]
 ```
 
-- **Strict one-way dependency graph**: `@dspws/blueprint` and `@dspws/catalog` have zero runtime dependencies; `@dspws/core` builds on their public contracts and runs identically in Node.js (`>=22`), browsers, and Web Workers.
-- **Type-checked public specs**: Each open-source library maintains a pure `.d.ts` contract verified in CI against its implementation.
+- One-way dependency graph: `@dspws/blueprint` and `@dspws/catalog` have zero runtime dependencies; `@dspws/core` builds on their public contracts and runs identically in Node.js (`>=22`), browsers, and Web Workers.
+- Type-checked public specs: each open-source library maintains a pure `.d.ts` contract verified in CI against its implementation.
 
 ---
 
