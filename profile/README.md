@@ -33,6 +33,18 @@ flowchart LR
 
 ---
 
+## Agent Skills · AI 编程助手技能
+
+Each open-source library bundles a `SKILL.md` under `skills/` (published with the npm package and installable directly via [`skills`](https://skills.sh)):
+
+```bash
+npx skills add dsp-workshop/blueprint
+npx skills add dsp-workshop/catalog
+npx skills add dsp-workshop/core
+```
+
+---
+
 ## Feedback & Issues · 问题反馈与建议
 
 - Web designer bugs & feature requests: [Open an issue in `dsp-workshop/website`](https://github.com/dsp-workshop/website/issues)
