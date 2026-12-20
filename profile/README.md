@@ -1,25 +1,23 @@
-# DSP Workshop · 戴森工坊
+# DSP Workshop
 
 > Browser-based 3D factory & blueprint designer and open-source TypeScript toolkit for *Dyson Sphere Program* (aligned with game version **`0.10.35.29659`**).
->
-> 面向《戴森球计划》的浏览器端 3D 工厂与蓝图设计器及开源 TypeScript 工具链（对齐游戏版本 **`0.10.35.29659`**）。
 
-**Web Designer / 在线设计器**: **[https://dspws.net](https://dspws.net)**
+**Web Designer**: **[https://dspws.net](https://dspws.net)**
 
 ---
 
-## Repositories · 仓库矩阵
+## Repositories
 
-| Repository | Package | License | Description / 简介 |
+| Repository | Package | License | Description |
 | --- | --- | --- | --- |
-| [`dsp-workshop/blueprint`](https://github.com/dsp-workshop/blueprint) | `@dspws/blueprint` | MIT | Zero-dependency native DSP blueprint text/binary codec, GZip, `MD5F`, and zero-decompression header rewriter.<br>零依赖戴森球原生蓝图编解码、GZip、`MD5F` 与无解压头部重写库。 |
-| [`dsp-workshop/catalog`](https://github.com/dsp-workshop/catalog) | `@dspws/catalog` | MIT | Zero-dependency frozen static game catalog (items, prefabs, recipes, signal icons, tones, palettes, build menu).<br>零依赖游戏静态数据目录（物品、预制体、配方、信号图标、音色、调色板与建造栏）。 |
-| [`dsp-workshop/core`](https://github.com/dsp-workshop/core) | `@dspws/core` | MIT | Dense SoA factory topology engine, 26 native placement/collision/latitude diagnostics, binary snapshots, and lossless blueprint projection.<br>工厂拓扑引擎、26 项原版碰撞/规则/纬度诊断、二进制快照与无损蓝图投影。 |
-| [`dsp-workshop/website`](https://github.com/dsp-workshop/website) | — | Docs & Issues | User guides, shortcut reference, and public issue tracker for [dspws.net](https://dspws.net).<br>在线设计器的功能说明、快捷键指南与公开问题反馈入口。 |
+| [`dsp-workshop/blueprint`](https://github.com/dsp-workshop/blueprint) | `@dspws/blueprint` | MIT | Zero-dependency native DSP blueprint text/binary codec, GZip, `MD5F`, and zero-decompression header rewriter. |
+| [`dsp-workshop/catalog`](https://github.com/dsp-workshop/catalog) | `@dspws/catalog` | MIT | Zero-dependency frozen static game catalog (items, prefabs, recipes, signal icons, tones, palettes, build menu). |
+| [`dsp-workshop/core`](https://github.com/dsp-workshop/core) | `@dspws/core` | MIT | Dense SoA factory topology engine, 26 native placement/collision/latitude diagnostics, binary snapshots, and lossless blueprint projection. |
+| [`dsp-workshop/website`](https://github.com/dsp-workshop/website) | — | Docs & Issues | User guides, shortcut reference, and public issue tracker for [dspws.net](https://dspws.net). |
 
 ---
 
-## Architecture · 依赖关系
+## Architecture
 
 ```mermaid
 flowchart LR
@@ -33,7 +31,7 @@ flowchart LR
 
 ---
 
-## Agent Skills · AI 编程助手技能
+## Agent Skills
 
 Each open-source library bundles a `SKILL.md` under `skills/` (published with the npm package and installable directly via [`skills`](https://skills.sh)):
 
@@ -45,14 +43,14 @@ npx skills add dsp-workshop/core
 
 ---
 
-## Feedback & Issues · 问题反馈与建议
+## Feedback & Issues
 
 - Web designer bugs & feature requests: [Open an issue in `dsp-workshop/website`](https://github.com/dsp-workshop/website/issues)
 - Library bugs or API proposals: open an issue directly in [`blueprint`](https://github.com/dsp-workshop/blueprint/issues), [`catalog`](https://github.com/dsp-workshop/catalog/issues), or [`core`](https://github.com/dsp-workshop/core/issues).
-- Direct contact / 商务与版权联系: [contact@dspws.net](mailto:contact@dspws.net)
+- Direct contact: [contact@dspws.net](mailto:contact@dspws.net)
 
 ---
 
-## Disclaimer · 版权声明
+## Disclaimer
 
-*DSP Workshop* is an independent third-party community project. *Dyson Sphere Program* and all related game data and icon assets are the property of **Youthcat Studio** (柚子猫工作室).
+*DSP Workshop* is an independent third-party community project. *Dyson Sphere Program* and all related game data and icon assets are the property of **Youthcat Studio**.
